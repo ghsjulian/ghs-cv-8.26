@@ -1,5 +1,28 @@
 const projectsData = [
   {
+    id: 21,
+    category: "Full Stack",
+    title: "Echo Mind — Anonymous Emotional AI Support Platform",
+    subtitle:
+      "TEcho Mind is a safe, compassionate, and 100% anonymous digital haven for mental wellness, emotional expression, and human connection.",
+    image: "/projects/echo-mind.png",
+    description:
+      "Echo Mind is a safe, compassionate, and 100% anonymous digital haven for mental wellness, emotional expression, and human connection.",
+    duration: "13 Days",
+    tools: [
+      "HTML5",
+      "CSS3",
+      "JavaScript(ES6+)",
+      "Node.js",
+      "Gemini AI",
+      "Express",
+      "Typescript",
+    ],
+    liveDemo: "https://echo-mind-app.onrender.com",
+    github: "https://github.com/ghsjulian/echo-mind",
+    featured: true,
+  },
+  {
     id: 20,
     category: "Full Stack",
     title: "Rag AI A Full Stack Chatbot",
