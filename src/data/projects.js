@@ -1,10 +1,33 @@
 const projectsData = [
   {
+    id: 22,
+    category: "Full Stack",
+    title: "Echo Mind — Anonymous Emotional AI Support Platform",
+    subtitle:
+      "ALL BIZZ Entertainment - is a modern full-stack music platform that enables artists, creators, and listeners to connect through music. The platform provides secure authentication, music uploads, profile management, social interaction, real-time engagement, and an intuitive responsive interface designed for both desktop and mobile devices.",
+    image: "/projects/allbizz.png",
+    description:
+      "ALL BIZZ Entertainment - is a modern full-stack music platform that enables artists, creators, and listeners to connect through music. The platform provides secure authentication, music uploads, profile management, social interaction, real-time engagement, and an intuitive responsive interface designed for both desktop and mobile devices.",
+    duration: "23 Days",
+    tools: [
+      "CSS3",
+      "JavaScript(ES6+)",
+      "Node.js",
+      "React",
+      "Stripe",
+      "Express",
+      "Typescript",
+    ],
+    liveDemo: "https://music-studio-pe8e.onrender.com",
+    github: "https://github.com/ghsjulian/music-studio",
+    featured: true,
+  },
+  {
     id: 21,
     category: "Full Stack",
     title: "Echo Mind — Anonymous Emotional AI Support Platform",
     subtitle:
-      "TEcho Mind is a safe, compassionate, and 100% anonymous digital haven for mental wellness, emotional expression, and human connection.",
+      "Echo Mind is a safe, compassionate, and 100% anonymous digital haven for mental wellness, emotional expression, and human connection.",
     image: "/projects/echo-mind.png",
     description:
       "Echo Mind is a safe, compassionate, and 100% anonymous digital haven for mental wellness, emotional expression, and human connection.",
