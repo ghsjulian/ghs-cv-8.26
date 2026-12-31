@@ -2,7 +2,7 @@ const projectsData = [
   {
     id: 22,
     category: "Full Stack",
-    title: "Echo Mind — Anonymous Emotional AI Support Platform",
+    title: "Music & Artist Development Social Platform",
     subtitle:
       "ALL BIZZ Entertainment - is a modern full-stack music platform that enables artists, creators, and listeners to connect through music. The platform provides secure authentication, music uploads, profile management, social interaction, real-time engagement, and an intuitive responsive interface designed for both desktop and mobile devices.",
     image: "/projects/allbizz.png",
